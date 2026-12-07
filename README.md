@@ -65,8 +65,8 @@ flowchart LR
 1. Clone o repositório e instale as dependências:
 
    ```bash
-   git clone https://github.com/neorh/Gen_AI_Databases.git
-   cd Gen_AI_Databases
+   git clone https://github.com/neorh/iautos-bot-rag.git
+   cd iautos-bot-rag
    pip install -r requirements.txt
    ```
 
